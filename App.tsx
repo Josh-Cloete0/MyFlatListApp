@@ -72,16 +72,18 @@ const deleteUser =(id) =>{
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>👋 My Dynamic FlatList</Text>
+      <Text style={styles.title}> The FlatList🕵️</Text>
 
       {/* Input fields */}
       <View style={styles.inputContainer}>
+        <Text style={{ color: "#fff", marginBottom: 10 }}>What's the user Name?</Text>
         <TextInput
           style={styles.input}
           placeholder="Enter name"
           value={newName}
           onChangeText={setNewName}
         />
+        <Text style={{ color: "#fff", marginBottom: 10 }}>What's the user Age?</Text>
         <TextInput
           style={styles.input}
           placeholder="Enter age"
@@ -89,13 +91,14 @@ const deleteUser =(id) =>{
           onChangeText={setNewAge}
           keyboardType="numeric"
         />
+        <Text style={{ color: "#fff", marginBottom: 10 }}>What's the user Favourite Colour?</Text>
         <TextInput
           style={styles.input}
           placeholder="Enter favourite colour"
           value={newColour}
           onChangeText={setNewColour}
         />
-        <Button title="Add User" onPress={addUser} />
+        <Button color={"#555"} title="Add User" onPress={addUser} />
       </View>
 
       {/* FlatList */}
@@ -118,7 +121,7 @@ const deleteUser =(id) =>{
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#fff",
+    backgroundColor: "#111396ff",
     paddingTop: 50,
     paddingHorizontal: 20,
   },
@@ -138,10 +141,15 @@ const styles = StyleSheet.create({
     borderRadius: 5,
   },
   item: {
-    backgroundColor: "#f0f0f0",
+    backgroundColor: "#ff9ceaff",
     padding: 15,
     marginVertical: 8,
     borderRadius: 8,
+    shadowColor: "#000000ff",
+    shadowOffset: { width: 4, height: 5 },
+    shadowOpacity: 0.3,
+    shadowRadius: 3,
+    elevation: 5,
   },
   name: {
     fontSize: 18,
@@ -156,7 +164,7 @@ const styles = StyleSheet.create({
     color: "#333",
   },
   deleteButton: {
-    backgroundColor: "#ff4444",
+    backgroundColor: "#000000ff",
     padding: 10,
     borderRadius: 5,
     alignItems: "center",
